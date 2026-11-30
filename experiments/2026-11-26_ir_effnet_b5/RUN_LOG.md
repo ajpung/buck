@@ -42,3 +42,11 @@ all p = 1. The dry run shows the baseline's IR accuracy is 0.615 on the
 confirmatory 26 and 0.346 on the hypothesis-generating 26. The hypothesis was
 generated on the hardest IR images, so regression to the mean would favour
 B5 there. This is why the confirmatory subset is primary.
+
+## 7. Timing check (2026-11-27 09:44)
+
+Seed 42 started 22:28; folds 1-6 done by 08:47 (~1.7 h/fold, GPU ~31% busy,
+so likely data-loading bound at 600 px x multiplier 8). Projected finish of all
+30 folds ~2026-11-29 01:00, not the ~20 h first estimated. Run left unchanged
+(changing anything mid-run would be a protocol deviation). Per-fold val
+numbers in the log are training monitors only, not endpoints.
