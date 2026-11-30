@@ -50,3 +50,13 @@ so likely data-loading bound at 600 px x multiplier 8). Projected finish of all
 30 folds ~2026-11-29 01:00, not the ~20 h first estimated. Run left unchanged
 (changing anything mid-run would be a protocol deviation). Per-fold val
 numbers in the log are training monitors only, not endpoints.
+
+## 8. Training finished
+
+Seeds 42/43/44 done 2026-11-27 14:39, 11-28 04:50, 11-28 21:32; 30
+checkpoints, no errors, test skipped in every log.
+
+## 9. Gate 5 and analysis
+
+`oof.py --arm b5` (log `logs/oof_b5.log`): gate passes (0.627 vs 1.000).
+`analyze.py` run once, 2026-11-29 21:33. Rule fails; see RESULTS.md.
