@@ -25,3 +25,27 @@
      (token Grad-CAM is noisier than CNN Grad-CAM). Acceptable, not pretty.
    - Post-pin weekly deer (descriptive, n=2): 0 exact, 2 within one.
    Artifacts: benchmark_runs/deploy_candidate/vit_base_dinov3_full_s42_{fp16,fp32}.pth
+9. Prospective weekly log built: `../prospective_weekly_log/log_weekly.py`
+   (rows keyed by file SHA-256; only photos predicted while still `xpx` are
+   ever scored). First row: 261119 KY (IR), old B5 4.5, new ViT 2.5.
+10. Replica check of the old B5 vs ages recorded from the live website: same
+    answer on 46/61 weekly deer. The inputs differ (the website gets the
+    user's interactive crop, the replica gets the saved squared file), so
+    the CSV `AgeMyDeer` column and a model run on saved files are not
+    interchangeable. Prediction is sensitive to the crop.
+11. EXPLORATORY (not pre-registered) fair comparison on the same files, deer
+    collected >= 250920 (after the B5 was trained, cutoff guessed from its
+    name 251809): old B5 replica vs ViT held-out predictions (OOF ensemble
+    for dev images, stored locked-test predictions for test images; not the
+    single deployed model). Colour n=25: exact 9 vs 16 (only-old 1,
+    only-ViT 8, p=0.039), within-one 19 vs 24. IR n=28: exact 15 vs 15,
+    within-one 24 vs 24. All n=53: exact 24 vs 31, within-one 43 vs 48.
+    The earlier "website wins on IR 13 vs 9" came from different inputs.
+12. Website swap prepared on branch `vit-model` in a git worktree at
+    `D:\Dropbox\AI Projects\deer-age-api-vit` (deer-age-api itself untouched,
+    still on main). Changes: deer_vit.py added; app.py ViTAnalyzer +
+    TRAILCAM_MODEL env switch (vit default, b5 rollback) + MODEL_DIR;
+    requirements timm>=1.0.20. Uncommitted. Local test with Flask test
+    client: /analyze returns the same age/confidence as deer_vit directly,
+    heatmap renders; TRAILCAM_MODEL=b5 loads the old model. VIT_URL is a
+    placeholder until the fp16 file is uploaded to Dropbox.
