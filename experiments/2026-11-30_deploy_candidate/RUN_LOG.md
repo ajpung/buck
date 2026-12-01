@@ -49,3 +49,9 @@
     client: /analyze returns the same age/confidence as deer_vit directly,
     heatmap renders; TRAILCAM_MODEL=b5 loads the old model. VIT_URL is a
     placeholder until the fp16 file is uploaded to Dropbox.
+13. DEPLOYED 2026-12-01. deer-age-api main: 2d03c65 (ViT), dcfe20a (Dockerfile
+    `&&` fix; the Jan 31 Dockerfile never built), b1e714a (TORCH_THREADS=2 cap).
+    Live latency before the cap: 24-41 s (no heatmap), ~100 s (heatmap);
+    after: 0.6-0.7 s and 1.7 s. Live API vs local deer_vit on 8 deer: 8/8 same
+    age, worst |dp| 9e-7. (Most of those 8 were training images: this checks
+    the deployment, not accuracy.)

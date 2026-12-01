@@ -152,7 +152,11 @@ def load_vote_targets(records, class_ages, csv_path=None, verbose=True):
     with open(csv_path, newline="", encoding="utf-8-sig") as fh:
         for row in csv.DictReader(fh):
             try:
-                votes = np.array([float(row[str(a)]) for a in ages])
+                # The CSV stores shares as "59%". Without stripping the sign
+                # every row failed float() and was skipped, so --soft-labels
+                # silently trained on hard labels (found 2026-12-01: 0 of 297
+                # images matched).
+                votes = np.array([float(str(row[str(a)]).strip().rstrip("%")) for a in ages])
                 answer = float(row["Correct"])
             except (KeyError, TypeError, ValueError):
                 continue
