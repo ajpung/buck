@@ -1,0 +1,300 @@
+\begin{thebibliography}{39}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Adebayo et~al.(2018)Adebayo, Gilmer, Muelly, Goodfellow, Hardt, and
+  Kim]{adebayo2018sanity}
+Julius Adebayo, Justin Gilmer, Michael Muelly, Ian Goodfellow, Moritz Hardt,
+  and Been Kim.
+\newblock Sanity checks for saliency maps.
+\newblock In \emph{Advances in Neural Information Processing Systems
+  (NeurIPS)}, volume~31, 2018.
+
+\bibitem[Beery et~al.(2018)Beery, Van~Horn, and Perona]{beery2018recognition}
+Sara Beery, Grant Van~Horn, and Pietro Perona.
+\newblock Recognition in terra incognita.
+\newblock In \emph{Proceedings of the European Conference on Computer Vision
+  (ECCV)}, pp.\  456--473, 2018.
+
+\bibitem[Beery et~al.(2019)Beery, Morris, and Yang]{beery2019efficient}
+Sara Beery, Dan Morris, and Siyu Yang.
+\newblock Efficient pipeline for camera trap image review.
+\newblock arXiv:1907.06772, 2019.
+
+\bibitem[Cawley \& Talbot(2010)Cawley and Talbot]{cawley2010overfitting}
+Gavin~C. Cawley and Nicola L.~C. Talbot.
+\newblock On over-fitting in model selection and subsequent selection bias in
+  performance evaluation.
+\newblock \emph{Journal of Machine Learning Research}, 11:\penalty0 2079--2107,
+  2010.
+
+\bibitem[Chefer et~al.(2021)Chefer, Gur, and Wolf]{chefer2021transformer}
+Hila Chefer, Shir Gur, and Lior Wolf.
+\newblock Transformer interpretability beyond attention visualization.
+\newblock In \emph{Proceedings of the IEEE/CVF Conference on Computer Vision
+  and Pattern Recognition (CVPR)}, pp.\  782--791, 2021.
+
+\bibitem[Cohen(1968)]{cohen1968weighted}
+Jacob Cohen.
+\newblock Weighted kappa: nominal scale agreement provision for scaled
+  disagreement or partial credit.
+\newblock \emph{Psychological Bulletin}, 70\penalty0 (4):\penalty0 213--220,
+  1968.
+\newblock \doi{10.1037/h0026256}.
+
+\bibitem[Cooper et~al.(2013)Cooper, Sieckenius, and Silva]{cooper2013dentine}
+Susan~M. Cooper, S.~Scott Sieckenius, and Andrea~L. Silva.
+\newblock Dentine method: aging white-tailed deer by tooth measurements.
+\newblock \emph{Wildlife Society Bulletin}, 37\penalty0 (2):\penalty0 451--457,
+  2013.
+\newblock \doi{10.1002/wsb.275}.
+
+\bibitem[Dosovitskiy et~al.(2021)Dosovitskiy, Beyer, Kolesnikov, Weissenborn,
+  Zhai, Unterthiner, Dehghani, Minderer, Heigold, Gelly, Uszkoreit, and
+  Houlsby]{dosovitskiy2021image}
+Alexey Dosovitskiy, Lucas Beyer, Alexander Kolesnikov, Dirk Weissenborn,
+  Xiaohua Zhai, Thomas Unterthiner, Mostafa Dehghani, Matthias Minderer, Georg
+  Heigold, Sylvain Gelly, Jakob Uszkoreit, and Neil Houlsby.
+\newblock An image is worth 16x16 words: transformers for image recognition at
+  scale.
+\newblock In \emph{International Conference on Learning Representations
+  (ICLR)}, 2021.
+
+\bibitem[Field \& Welsh(2007)Field and Welsh]{field2007bootstrapping}
+Christopher~A. Field and Alan~H. Welsh.
+\newblock Bootstrapping clustered data.
+\newblock \emph{Journal of the Royal Statistical Society: Series B},
+  69\penalty0 (3):\penalty0 369--390, 2007.
+\newblock \doi{10.1111/j.1467-9868.2007.00593.x}.
+
+\bibitem[Flinn(2010)]{flinn2010accuracy}
+Jesse~J. Flinn.
+\newblock Accuracy of estimating age and antler size of photographed deer.
+\newblock Master's thesis, Mississippi State University, 2010.
+
+\bibitem[Gee et~al.(2014)Gee, Webb, and Holman]{gee2013accuracy}
+Kenneth~L. Gee, Stephen~L. Webb, and John~H. Holman.
+\newblock Accuracy and implications of visually estimating age of male
+  white-tailed deer using physical characteristics from photographs.
+\newblock \emph{Wildlife Society Bulletin}, 38\penalty0 (1):\penalty0 96--102,
+  2014.
+\newblock \doi{10.1002/wsb.359}.
+
+\bibitem[Geirhos et~al.(2020)Geirhos, Jacobsen, Michaelis, Zemel, Brendel,
+  Bethge, and Wichmann]{geirhos2020shortcut}
+Robert Geirhos, J{\"o}rn-Henrik Jacobsen, Claudio Michaelis, Richard Zemel,
+  Wieland Brendel, Matthias Bethge, and Felix~A. Wichmann.
+\newblock Shortcut learning in deep neural networks.
+\newblock \emph{Nature Machine Intelligence}, 2:\penalty0 665--673, 2020.
+\newblock \doi{10.1038/s42256-020-00257-z}.
+
+\bibitem[Gilbert \& Stolt(1970)Gilbert and Stolt]{gilbert1970variability}
+F.~F. Gilbert and S.~L. Stolt.
+\newblock Variability in aging {M}aine white-tailed deer by tooth-wear
+  characteristics.
+\newblock \emph{The Journal of Wildlife Management}, 34\penalty0 (3):\penalty0
+  532--535, 1970.
+\newblock \doi{10.2307/3798858}.
+
+\bibitem[Guo et~al.(2017)Guo, Pleiss, Sun, and Weinberger]{guo2017calibration}
+Chuan Guo, Geoff Pleiss, Yu~Sun, and Kilian~Q. Weinberger.
+\newblock On calibration of modern neural networks.
+\newblock In \emph{Proceedings of the 34th International Conference on Machine
+  Learning}, volume~70 of \emph{PMLR}, pp.\  1321--1330, 2017.
+
+\bibitem[He et~al.(2016)He, Zhang, Ren, and Sun]{he2016deep}
+Kaiming He, Xiangyu Zhang, Shaoqing Ren, and Jian Sun.
+\newblock Deep residual learning for image recognition.
+\newblock In \emph{Proceedings of the IEEE Conference on Computer Vision and
+  Pattern Recognition (CVPR)}, pp.\  770--778, 2016.
+
+\bibitem[Kapoor \& Narayanan(2023)Kapoor and Narayanan]{kapoor2023leakage}
+Sayash Kapoor and Arvind Narayanan.
+\newblock Leakage and the reproducibility crisis in machine-learning-based
+  science.
+\newblock \emph{Patterns}, 4\penalty0 (9):\penalty0 100804, 2023.
+\newblock \doi{10.1016/j.patter.2023.100804}.
+
+\bibitem[Kaufman et~al.(2012)Kaufman, Rosset, Perlich, and
+  Stitelman]{kaufman2012leakage}
+Shachar Kaufman, Saharon Rosset, Claudia Perlich, and Ori Stitelman.
+\newblock Leakage in data mining: formulation, detection, and avoidance.
+\newblock \emph{ACM Transactions on Knowledge Discovery from Data}, 6\penalty0
+  (4):\penalty0 1--21, 2012.
+\newblock \doi{10.1145/2382577.2382579}.
+
+\bibitem[Liu et~al.(2022)Liu, Mao, Wu, Feichtenhofer, Darrell, and
+  Xie]{liu2022convnet}
+Zhuang Liu, Hanzi Mao, Chao-Yuan Wu, Christoph Feichtenhofer, Trevor Darrell,
+  and Saining Xie.
+\newblock A {ConvNet} for the 2020s.
+\newblock In \emph{Proceedings of the IEEE/CVF Conference on Computer Vision
+  and Pattern Recognition (CVPR)}, pp.\  11976--11986, 2022.
+
+\bibitem[Loshchilov \& Hutter(2017)Loshchilov and Hutter]{loshchilov2017sgdr}
+Ilya Loshchilov and Frank Hutter.
+\newblock {SGDR}: stochastic gradient descent with warm restarts.
+\newblock In \emph{International Conference on Learning Representations
+  (ICLR)}, 2017.
+
+\bibitem[Loshchilov \& Hutter(2019)Loshchilov and
+  Hutter]{loshchilov2019decoupled}
+Ilya Loshchilov and Frank Hutter.
+\newblock Decoupled weight decay regularization.
+\newblock In \emph{International Conference on Learning Representations
+  (ICLR)}, 2019.
+
+\bibitem[McNemar(1947)]{mcnemar1947note}
+Quinn McNemar.
+\newblock Note on the sampling error of the difference between correlated
+  proportions or percentages.
+\newblock \emph{Psychometrika}, 12\penalty0 (2):\penalty0 153--157, 1947.
+\newblock \doi{10.1007/BF02295996}.
+
+\bibitem[{National Deer Association}(2026)]{agethis}
+{National Deer Association}.
+\newblock Age this! (weekly deer-aging feature).
+\newblock \url{https://deerassociation.com}, 2026.
+\newblock Accessed 2025--2026. VERIFY exact URL before submission.
+
+\bibitem[Norouzzadeh et~al.(2018)Norouzzadeh, Nguyen, Kosmala, Swanson, Palmer,
+  Packer, and Clune]{norouzzadeh2018automatically}
+Mohammad~Sadegh Norouzzadeh, Anh Nguyen, Margaret Kosmala, Alexandra Swanson,
+  Meredith~S. Palmer, Craig Packer, and Jeff Clune.
+\newblock Automatically identifying, counting, and describing wild animals in
+  camera-trap images with deep learning.
+\newblock \emph{Proceedings of the National Academy of Sciences}, 115\penalty0
+  (25):\penalty0 E5716--E5725, 2018.
+\newblock \doi{10.1073/pnas.1719367115}.
+
+\bibitem[Nosek et~al.(2018)Nosek, Ebersole, DeHaven, and
+  Mellor]{nosek2018preregistration}
+Brian~A. Nosek, Charles~R. Ebersole, Alexander~C. DeHaven, and David~T. Mellor.
+\newblock The preregistration revolution.
+\newblock \emph{Proceedings of the National Academy of Sciences}, 115\penalty0
+  (11):\penalty0 2600--2606, 2018.
+\newblock \doi{10.1073/pnas.1708274114}.
+
+\bibitem[Oquab et~al.(2024)Oquab, Darcet, Moutakanni, et~al.]{oquab2024dinov2}
+Maxime Oquab, Timoth{\'e}e Darcet, Th{\'e}o Moutakanni, et~al.
+\newblock {DINOv2}: learning robust visual features without supervision.
+\newblock \emph{Transactions on Machine Learning Research}, 2024.
+
+\bibitem[Paszke et~al.(2019)Paszke, Gross, Massa, et~al.]{paszke2019pytorch}
+Adam Paszke, Sam Gross, Francisco Massa, et~al.
+\newblock {PyTorch}: an imperative style, high-performance deep learning
+  library.
+\newblock In \emph{Advances in Neural Information Processing Systems
+  (NeurIPS)}, volume~32, 2019.
+
+\bibitem[Peterson et~al.(2019)Peterson, Battleday, Griffiths, and
+  Russakovsky]{peterson2019human}
+Joshua~C. Peterson, Ruairidh~M. Battleday, Thomas~L. Griffiths, and Olga
+  Russakovsky.
+\newblock Human uncertainty makes classification more robust.
+\newblock In \emph{Proceedings of the IEEE/CVF International Conference on
+  Computer Vision (ICCV)}, pp.\  9617--9626, 2019.
+
+\bibitem[Polyak \& Juditsky(1992)Polyak and Juditsky]{polyak1992acceleration}
+B.~T. Polyak and A.~B. Juditsky.
+\newblock Acceleration of stochastic approximation by averaging.
+\newblock \emph{SIAM Journal on Control and Optimization}, 30\penalty0
+  (4):\penalty0 838--855, 1992.
+\newblock \doi{10.1137/0330046}.
+
+\bibitem[Pung(2025)]{pung2025age}
+Aaron~J. Pung.
+\newblock Age classification of white-tailed deer via computer vision and deep
+  learning.
+\newblock bioRxiv preprint, 2025.
+
+\bibitem[Roberts et~al.(2017)Roberts, Bahn, Ciuti, Boyce, Elith,
+  Guillera-Arroita, Hauenstein, Lahoz-Monfort, Schr{\"o}der, Thuiller, Warton,
+  Wintle, Hartig, and Dormann]{roberts2017cross}
+David~R. Roberts, Volker Bahn, Simone Ciuti, Mark~S. Boyce, Jane Elith,
+  Gurutzeta Guillera-Arroita, Severin Hauenstein, Jos{\'e}~J. Lahoz-Monfort,
+  Boris Schr{\"o}der, Wilfried Thuiller, David~I. Warton, Brendan~A. Wintle,
+  Florian Hartig, and Carsten~F. Dormann.
+\newblock Cross-validation strategies for data with temporal, spatial,
+  hierarchical, or phylogenetic structure.
+\newblock \emph{Ecography}, 40\penalty0 (8):\penalty0 913--929, 2017.
+\newblock \doi{10.1111/ecog.02881}.
+
+\bibitem[Selvaraju et~al.(2017)Selvaraju, Cogswell, Das, Vedantam, Parikh, and
+  Batra]{selvaraju2017gradcam}
+Ramprasaath~R. Selvaraju, Michael Cogswell, Abhishek Das, Ramakrishna Vedantam,
+  Devi Parikh, and Dhruv Batra.
+\newblock {Grad-CAM}: visual explanations from deep networks via gradient-based
+  localization.
+\newblock In \emph{Proceedings of the IEEE International Conference on Computer
+  Vision (ICCV)}, pp.\  618--626, 2017.
+
+\bibitem[Severinghaus(1949)]{severinghaus1949tooth}
+C.~W. Severinghaus.
+\newblock Tooth development and wear as criteria of age in white-tailed deer.
+\newblock \emph{The Journal of Wildlife Management}, 13\penalty0 (2):\penalty0
+  195--216, 1949.
+\newblock \doi{10.2307/3796089}.
+
+\bibitem[Sim{\'e}oni et~al.(2025)Sim{\'e}oni, Vo, Seitzer,
+  et~al.]{simeoni2025dinov3}
+Oriane Sim{\'e}oni, Huy~V. Vo, Maximilian Seitzer, et~al.
+\newblock {DINOv3}.
+\newblock arXiv:2508.10104, 2025.
+
+\bibitem[Szegedy et~al.(2016)Szegedy, Vanhoucke, Ioffe, Shlens, and
+  Wojna]{szegedy2016rethinking}
+Christian Szegedy, Vincent Vanhoucke, Sergey Ioffe, Jon Shlens, and Zbigniew
+  Wojna.
+\newblock Rethinking the {Inception} architecture for computer vision.
+\newblock In \emph{Proceedings of the IEEE Conference on Computer Vision and
+  Pattern Recognition (CVPR)}, pp.\  2818--2826, 2016.
+
+\bibitem[Tabak et~al.(2019)Tabak, Norouzzadeh, Wolfson, Sweeney, VerCauteren,
+  Snow, Halseth, Di~Salvo, Lewis, White, Teton, Beasley, Schlichting, Boughton,
+  Wight, Newkirk, Ivan, Odell, Brook, Lukacs, Moeller, Mandeville, Clune, and
+  Miller]{tabak2019machine}
+Michael~A. Tabak, Mohammad~S. Norouzzadeh, David~W. Wolfson, Steven~J. Sweeney,
+  Kurt~C. VerCauteren, Nathan~P. Snow, Joseph~M. Halseth, Paul~A. Di~Salvo,
+  Jesse~S. Lewis, Michael~D. White, Ben Teton, James~C. Beasley, Peter~E.
+  Schlichting, Raoul~K. Boughton, Bethany Wight, Eric~S. Newkirk, Jacob~S.
+  Ivan, Eric~A. Odell, Ryan~K. Brook, Paul~M. Lukacs, Anna~K. Moeller,
+  Elizabeth~G. Mandeville, Jeff Clune, and Ryan~S. Miller.
+\newblock Machine learning to classify animal species in camera trap images:
+  applications in ecology.
+\newblock \emph{Methods in Ecology and Evolution}, 10\penalty0 (4):\penalty0
+  585--590, 2019.
+\newblock \doi{10.1111/2041-210X.13120}.
+
+\bibitem[Tan \& Le(2019)Tan and Le]{tan2019efficientnet}
+Mingxing Tan and Quoc Le.
+\newblock {EfficientNet}: rethinking model scaling for convolutional neural
+  networks.
+\newblock In \emph{Proceedings of the 36th International Conference on Machine
+  Learning}, volume~97 of \emph{PMLR}, pp.\  6105--6114, 2019.
+
+\bibitem[Varma \& Simon(2006)Varma and Simon]{varma2006bias}
+Sudhir Varma and Richard Simon.
+\newblock Bias in error estimation when using cross-validation for model
+  selection.
+\newblock \emph{BMC Bioinformatics}, 7:\penalty0 91, 2006.
+\newblock \doi{10.1186/1471-2105-7-91}.
+
+\bibitem[Wightman(2019)]{wightman2019timm}
+Ross Wightman.
+\newblock {PyTorch} image models.
+\newblock \url{https://github.com/huggingface/pytorch-image-models}, 2019.
+
+\bibitem[Woo et~al.(2023)Woo, Debnath, Hu, Chen, Liu, Kweon, and
+  Xie]{woo2023convnextv2}
+Sanghyun Woo, Shoubhik Debnath, Ronghang Hu, Xinlei Chen, Zhuang Liu, In~So
+  Kweon, and Saining Xie.
+\newblock {ConvNeXt V2}: co-designing and scaling {ConvNets} with masked
+  autoencoders.
+\newblock In \emph{Proceedings of the IEEE/CVF Conference on Computer Vision
+  and Pattern Recognition (CVPR)}, pp.\  16133--16142, 2023.
+
+\end{thebibliography}

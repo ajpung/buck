@@ -16,3 +16,7 @@
    both arms: all diffs 0. Baseline calibration: NLL 0.911, ECE 0.105, mean
    confidence 0.727 vs accuracy 0.669 (overconfident).
 6. Training launched (background).
+7. Training done 17:46 (3 x 10 folds; the one "error" grep hit per log is the
+   CSV-mismatch notice). Gate 5: own-fold 0.648 vs 0.956, pass. Per-seed OOF
+   0.657 / 0.632 / 0.669, ensemble 0.665.
+8. analyze.py run once: not adopted. See RESULTS.md.
