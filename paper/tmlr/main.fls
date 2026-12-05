@@ -231,6 +231,7 @@ INPUT ..\figures\confusion.pdf
 INPUT ..\figures\confusion.pdf
 INPUT ..\figures\confusion.pdf
 INPUT ..\figures\confusion.pdf
+INPUT C:\Users\aaron\AppData\Local\Programs\MiKTeX\fonts\enc\dvips\lm\lm-mathit.enc
 INPUT C:\Users\aaron\AppData\Local\Programs\MiKTeX\fonts\tfm\public\lm\ec-lmr9.tfm
 INPUT C:\Users\aaron\AppData\Local\Programs\MiKTeX\fonts\tfm\public\lm\rm-lmr9.tfm
 INPUT C:\Users\aaron\AppData\Local\Programs\MiKTeX\fonts\tfm\public\lm\rm-lmr6.tfm
@@ -248,7 +249,6 @@ INPUT C:\Users\aaron\AppData\Local\Programs\MiKTeX\fonts\tfm\public\lm\lmmib10.t
 INPUT C:\Users\aaron\AppData\Local\Programs\MiKTeX\fonts\tfm\public\lm\lmmib7.tfm
 INPUT C:\Users\aaron\AppData\Local\Programs\MiKTeX\fonts\tfm\public\lm\lmbsy10.tfm
 INPUT C:\Users\aaron\AppData\Local\Programs\MiKTeX\fonts\tfm\public\lm\lmbsy7.tfm
-INPUT C:\Users\aaron\AppData\Local\Programs\MiKTeX\fonts\enc\dvips\lm\lm-mathit.enc
 INPUT ..\figures\reliability.pdf
 INPUT ..\figures\reliability.pdf
 INPUT ..\figures\reliability.pdf

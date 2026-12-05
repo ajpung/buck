@@ -27,20 +27,19 @@
 \citation{oquab2024dinov2,simeoni2025dinov3}
 \citation{wightman2019timm}
 \citation{paszke2019pytorch}
-\citation{agethis}
 \@writefile{toc}{\contentsline {section}{\numberline {2}Related work}{2}{section.2}\protected@file@percent }
 \@writefile{toc}{\contentsline {paragraph}{Ageing deer.}{2}{section*.1}\protected@file@percent }
 \@writefile{toc}{\contentsline {paragraph}{Deep learning for camera traps.}{2}{section*.2}\protected@file@percent }
 \@writefile{toc}{\contentsline {paragraph}{Evaluation pitfalls.}{2}{section*.3}\protected@file@percent }
 \@writefile{toc}{\contentsline {paragraph}{Learning from human label distributions.}{2}{section*.4}\protected@file@percent }
-\@writefile{toc}{\contentsline {paragraph}{Backbones.}{2}{section*.5}\protected@file@percent }
+\citation{agethis}
 \citation{loshchilov2019decoupled}
 \citation{loshchilov2017sgdr}
 \citation{szegedy2016rethinking}
 \citation{polyak1992acceleration}
-\citation{cohen1968weighted}
 \@writefile{lot}{\contentsline {table}{\numberline {1}{\ignorespaces Images per age class. Infrared counts are included in the totals.}}{3}{table.1}\protected@file@percent }
 \newlabel{tab:data}{{1}{3}{Images per age class. Infrared counts are included in the totals}{table.1}{}}
+\@writefile{toc}{\contentsline {paragraph}{Backbones.}{3}{section*.5}\protected@file@percent }
 \@writefile{toc}{\contentsline {section}{\numberline {3}Data}{3}{section.3}\protected@file@percent }
 \newlabel{sec:data}{{3}{3}{Data}{section.3}{}}
 \@writefile{toc}{\contentsline {paragraph}{Source and labels.}{3}{section*.6}\protected@file@percent }
@@ -50,12 +49,11 @@
 \@writefile{toc}{\contentsline {section}{\numberline {4}Methods}{3}{section.4}\protected@file@percent }
 \newlabel{sec:protocol}{{4}{3}{Methods}{section.4}{}}
 \@writefile{toc}{\contentsline {subsection}{\numberline {4.1}Training recipe}{3}{subsection.4.1}\protected@file@percent }
-\@writefile{toc}{\contentsline {paragraph}{No best-epoch selection.}{3}{section*.10}\protected@file@percent }
+\citation{cohen1968weighted}
 \citation{field2007bootstrapping}
 \citation{mcnemar1947note}
 \citation{varma2006bias,cawley2010overfitting}
-\@writefile{lof}{\contentsline {figure}{\numberline {1}{\ignorespaces Architecture selection: five-fold grouped cross-validation QWK on the development pool, three seeds per model.}}{4}{figure.1}\protected@file@percent }
-\newlabel{fig:selection}{{1}{4}{Architecture selection: five-fold grouped cross-validation QWK on the development pool, three seeds per model}{figure.1}{}}
+\@writefile{toc}{\contentsline {paragraph}{No best-epoch selection.}{4}{section*.10}\protected@file@percent }
 \@writefile{toc}{\contentsline {subsection}{\numberline {4.2}Evaluation}{4}{subsection.4.2}\protected@file@percent }
 \@writefile{toc}{\contentsline {paragraph}{Metrics.}{4}{section*.11}\protected@file@percent }
 \@writefile{toc}{\contentsline {paragraph}{Uncertainty and paired tests.}{4}{section*.12}\protected@file@percent }
@@ -65,32 +63,34 @@
 \@writefile{toc}{\contentsline {subsection}{\numberline {5.1}Architecture selection}{4}{subsection.5.1}\protected@file@percent }
 \newlabel{sec:selection}{{5.1}{4}{Architecture selection}{subsection.5.1}{}}
 \@writefile{toc}{\contentsline {subsection}{\numberline {5.2}Agreement of the selected model}{4}{subsection.5.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {5.3}How evaluation choices inflate the estimate}{4}{subsection.5.3}\protected@file@percent }
+\newlabel{sec:inflation}{{5.3}{4}{How evaluation choices inflate the estimate}{subsection.5.3}{}}
+\@writefile{toc}{\contentsline {paragraph}{Image-level splits.}{4}{section*.15}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {1}{\ignorespaces Architecture selection: five-fold grouped cross-validation QWK on the development pool, three seeds per model.}}{5}{figure.1}\protected@file@percent }
+\newlabel{fig:selection}{{1}{5}{Architecture selection: five-fold grouped cross-validation QWK on the development pool, three seeds per model}{figure.1}{}}
 \@writefile{lot}{\contentsline {table}{\numberline {2}{\ignorespaces Agreement of the selected model (\texttt  {vit\_base\_dinov3}) with expert age estimates. Out-of-fold: three-seed ensemble, ten grouped folds. Test: average of 30 checkpoints, read once. Brackets: 95\% cluster-bootstrap CI.}}{5}{table.2}\protected@file@percent }
 \newlabel{tab:main}{{2}{5}{Agreement of the selected model (\texttt {vit\_base\_dinov3}) with expert age estimates. Out-of-fold: three-seed ensemble, ten grouped folds. Test: average of 30 checkpoints, read once. Brackets: 95\% cluster-bootstrap CI}{table.2}{}}
-\@writefile{lof}{\contentsline {figure}{\numberline {2}{\ignorespaces Row-normalised confusion matrices against the expert estimate.}}{5}{figure.2}\protected@file@percent }
-\newlabel{fig:confusion}{{2}{5}{Row-normalised confusion matrices against the expert estimate}{figure.2}{}}
-\@writefile{toc}{\contentsline {subsection}{\numberline {5.3}How evaluation choices inflate the estimate}{5}{subsection.5.3}\protected@file@percent }
-\newlabel{sec:inflation}{{5.3}{5}{How evaluation choices inflate the estimate}{subsection.5.3}{}}
-\@writefile{toc}{\contentsline {paragraph}{Image-level splits.}{5}{section*.15}\protected@file@percent }
 \@writefile{toc}{\contentsline {paragraph}{Best-epoch selection.}{5}{section*.16}\protected@file@percent }
-\@writefile{toc}{\contentsline {paragraph}{The earlier preprint.}{5}{section*.17}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Relation to the first study.}{5}{section*.17}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {5.4}Pre-registered attempts to improve agreement}{5}{subsection.5.4}\protected@file@percent }
+\newlabel{sec:prereg}{{5.4}{5}{Pre-registered attempts to improve agreement}{subsection.5.4}{}}
+\@writefile{toc}{\contentsline {paragraph}{Grayscale routing.}{5}{section*.18}\protected@file@percent }
 \citation{guo2017calibration}
-\citation{beery2019efficient}
+\@writefile{lof}{\contentsline {figure}{\numberline {2}{\ignorespaces Row-normalised confusion matrices against the expert estimate.}}{6}{figure.2}\protected@file@percent }
+\newlabel{fig:confusion}{{2}{6}{Row-normalised confusion matrices against the expert estimate}{figure.2}{}}
 \@writefile{lot}{\contentsline {table}{\numberline {3}{\ignorespaces Pre-registered follow-up experiments. All use the frozen corpus, grouped folds, three seeds and the leakage audit; each compares out-of-fold predictions with the baseline on the same images. ``Seeds'': seeds on which the new arm beat the baseline on the primary endpoint.}}{6}{table.3}\protected@file@percent }
 \newlabel{tab:prereg}{{3}{6}{Pre-registered follow-up experiments. All use the frozen corpus, grouped folds, three seeds and the leakage audit; each compares out-of-fold predictions with the baseline on the same images. ``Seeds'': seeds on which the new arm beat the baseline on the primary endpoint}{table.3}{}}
-\@writefile{toc}{\contentsline {subsection}{\numberline {5.4}Pre-registered attempts to improve agreement}{6}{subsection.5.4}\protected@file@percent }
-\newlabel{sec:prereg}{{5.4}{6}{Pre-registered attempts to improve agreement}{subsection.5.4}{}}
-\@writefile{toc}{\contentsline {paragraph}{Grayscale routing.}{6}{section*.18}\protected@file@percent }
 \@writefile{toc}{\contentsline {paragraph}{EfficientNet-B5 routing.}{6}{section*.19}\protected@file@percent }
 \@writefile{toc}{\contentsline {paragraph}{Soft labels.}{6}{section*.20}\protected@file@percent }
-\@writefile{toc}{\contentsline {subsection}{\numberline {5.5}Comparison with people}{6}{subsection.5.5}\protected@file@percent }
-\newlabel{sec:humans}{{5.5}{6}{Comparison with people}{subsection.5.5}{}}
+\citation{beery2019efficient}
 \citation{selvaraju2017gradcam,chefer2021transformer}
 \citation{adebayo2018sanity}
 \citation{gee2013accuracy}
 \citation{gee2013accuracy}
 \@writefile{lof}{\contentsline {figure}{\numberline {3}{\ignorespaces Reliability of out-of-fold confidence for one-hot and vote-share training targets. Bins with fewer than five images are omitted.}}{7}{figure.3}\protected@file@percent }
 \newlabel{fig:reliability}{{3}{7}{Reliability of out-of-fold confidence for one-hot and vote-share training targets. Bins with fewer than five images are omitted}{figure.3}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {5.5}Comparison with people}{7}{subsection.5.5}\protected@file@percent }
+\newlabel{sec:humans}{{5.5}{7}{Comparison with people}{subsection.5.5}{}}
 \@writefile{toc}{\contentsline {subsection}{\numberline {5.6}What the model uses}{7}{subsection.5.6}\protected@file@percent }
 \newlabel{sec:shortcut}{{5.6}{7}{What the model uses}{subsection.5.6}{}}
 \@writefile{toc}{\contentsline {paragraph}{Masking.}{7}{section*.21}\protected@file@percent }
@@ -98,14 +98,13 @@
 \@writefile{toc}{\contentsline {section}{\numberline {6}Discussion}{7}{section.6}\protected@file@percent }
 \newlabel{sec:discussion}{{6}{7}{Discussion}{section.6}{}}
 \@writefile{toc}{\contentsline {paragraph}{What the numbers mean.}{7}{section*.23}\protected@file@percent }
-\@writefile{toc}{\contentsline {paragraph}{How much the evaluation mattered.}{7}{section*.24}\protected@file@percent }
-\@writefile{toc}{\contentsline {paragraph}{Infrared.}{7}{section*.25}\protected@file@percent }
-\bibdata{refs}
 \@writefile{lof}{\contentsline {figure}{\numberline {4}{\ignorespaces Token Grad-CAM on photographs not drawn from the study data. No expert age estimate exists for these animals; the model's prediction is shown only to identify the class explained. (a)~James St.~John, CC~BY~2.0; (b)~U.S.\ Fish and Wildlife Service, public domain; (c)~U.S.\ National Park Service (Glacier NP), public domain; (d)~U.S.\ National Park Service, public domain. Panels (a) and (b) show bucks in velvet, a season under-represented in the study data.}}{8}{figure.4}\protected@file@percent }
 \newlabel{fig:heatmaps}{{4}{8}{Token Grad-CAM on photographs not drawn from the study data. No expert age estimate exists for these animals; the model's prediction is shown only to identify the class explained. (a)~James St.~John, CC~BY~2.0; (b)~U.S.\ Fish and Wildlife Service, public domain; (c)~U.S.\ National Park Service (Glacier NP), public domain; (d)~U.S.\ National Park Service, public domain. Panels (a) and (b) show bucks in velvet, a season under-represented in the study data}{figure.4}{}}
-\@writefile{toc}{\contentsline {paragraph}{Limitations.}{8}{section*.26}\protected@file@percent }
-\@writefile{toc}{\contentsline {paragraph}{Correcting the record.}{8}{section*.27}\protected@file@percent }
-\@writefile{toc}{\contentsline {section}{\numberline {7}Conclusion}{8}{section.7}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Dependence on the label source.}{8}{section*.24}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{How much the evaluation mattered.}{8}{section*.25}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Infrared.}{8}{section*.26}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Limitations.}{8}{section*.27}\protected@file@percent }
+\bibdata{refs}
 \bibcite{adebayo2018sanity}{{1}{2018}{{Adebayo et~al.}}{{Adebayo, Gilmer, Muelly, Goodfellow, Hardt, and Kim}}}
 \bibcite{beery2018recognition}{{2}{2018}{{Beery et~al.}}{{Beery, Van~Horn, and Perona}}}
 \bibcite{beery2019efficient}{{3}{2019}{{Beery et~al.}}{{Beery, Morris, and Yang}}}
@@ -115,6 +114,8 @@
 \bibcite{cooper2013dentine}{{7}{2013}{{Cooper et~al.}}{{Cooper, Sieckenius, and Silva}}}
 \bibcite{dosovitskiy2021image}{{8}{2021}{{Dosovitskiy et~al.}}{{Dosovitskiy, Beyer, Kolesnikov, Weissenborn, Zhai, Unterthiner, Dehghani, Minderer, Heigold, Gelly, Uszkoreit, and Houlsby}}}
 \bibcite{field2007bootstrapping}{{9}{2007}{{Field \& Welsh}}{{Field and Welsh}}}
+\@writefile{toc}{\contentsline {paragraph}{From feasibility to a reliable estimate.}{9}{section*.28}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {7}Conclusion}{9}{section.7}\protected@file@percent }
 \bibcite{flinn2010accuracy}{{10}{2010}{{Flinn}}{{}}}
 \bibcite{gee2013accuracy}{{11}{2014}{{Gee et~al.}}{{Gee, Webb, and Holman}}}
 \bibcite{geirhos2020shortcut}{{12}{2020}{{Geirhos et~al.}}{{Geirhos, Jacobsen, Michaelis, Zemel, Brendel, Bethge, and Wichmann}}}
@@ -148,10 +149,10 @@
 \bibstyle{tmlr}
 \@writefile{toc}{\contentsline {section}{\numberline {A}Leakage audit details}{11}{appendix.A}\protected@file@percent }
 \newlabel{app:audit}{{A}{11}{Leakage audit details}{appendix.A}{}}
-\@writefile{lot}{\contentsline {table}{\numberline {4}{\ignorespaces Leakage audit for every final arm (ten grouped folds, three seeds).}}{11}{table.4}\protected@file@percent }
-\newlabel{tab:audit}{{4}{11}{Leakage audit for every final arm (ten grouped folds, three seeds)}{table.4}{}}
-\@writefile{toc}{\contentsline {paragraph}{An incident the audit is designed to catch.}{11}{section*.31}\protected@file@percent }
-\@writefile{toc}{\contentsline {paragraph}{Reproducing recorded scores.}{11}{section*.32}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {4}{\ignorespaces Leakage audit for every final arm (ten grouped folds, three seeds).}}{12}{table.4}\protected@file@percent }
+\newlabel{tab:audit}{{4}{12}{Leakage audit for every final arm (ten grouped folds, three seeds)}{table.4}{}}
+\@writefile{toc}{\contentsline {paragraph}{An incident the audit is designed to catch.}{12}{section*.32}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Reproducing recorded scores.}{12}{section*.33}\protected@file@percent }
 \@writefile{toc}{\contentsline {section}{\numberline {B}Comparison with a previously deployed model}{12}{appendix.B}\protected@file@percent }
 \newlabel{app:deployed}{{B}{12}{Comparison with a previously deployed model}{appendix.B}{}}
 \gdef \@abspage@last{12}
