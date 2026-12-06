@@ -16,8 +16,9 @@ Julius Adebayo, Justin Gilmer, Michael Muelly, Ian Goodfellow, Moritz Hardt,
 \bibitem[Beery et~al.(2018)Beery, Van~Horn, and Perona]{beery2018recognition}
 Sara Beery, Grant Van~Horn, and Pietro Perona.
 \newblock Recognition in terra incognita.
-\newblock In \emph{Proceedings of the European Conference on Computer Vision
-  (ECCV)}, pp.\  456--473, 2018.
+\newblock In \emph{Computer Vision -- ECCV 2018}, Lecture Notes in Computer
+  Science, pp.\  472--489, 2018.
+\newblock \doi{10.1007/978-3-030-01270-0_28}.
 
 \bibitem[Beery et~al.(2019)Beery, Morris, and Yang]{beery2019efficient}
 Sara Beery, Dan Morris, and Siyu Yang.
@@ -28,8 +29,8 @@ Sara Beery, Dan Morris, and Siyu Yang.
 Gavin~C. Cawley and Nicola L.~C. Talbot.
 \newblock On over-fitting in model selection and subsequent selection bias in
   performance evaluation.
-\newblock \emph{Journal of Machine Learning Research}, 11:\penalty0 2079--2107,
-  2010.
+\newblock \emph{Journal of Machine Learning Research}, 11\penalty0
+  (70):\penalty0 2079--2107, 2010.
 
 \bibitem[Chefer et~al.(2021)Chefer, Gur, and Wolf]{chefer2021transformer}
 Hila Chefer, Shir Gur, and Lior Wolf.
@@ -46,7 +47,7 @@ Jacob Cohen.
 \newblock \doi{10.1037/h0026256}.
 
 \bibitem[Cooper et~al.(2013)Cooper, Sieckenius, and Silva]{cooper2013dentine}
-Susan~M. Cooper, S.~Scott Sieckenius, and Andrea~L. Silva.
+Susan~M. Cooper, Shane~S. Sieckenius, and Andrea~L. Silva.
 \newblock Dentine method: aging white-tailed deer by tooth measurements.
 \newblock \emph{Wildlife Society Bulletin}, 37\penalty0 (2):\penalty0 451--457,
   2013.
@@ -70,10 +71,14 @@ Christopher~A. Field and Alan~H. Welsh.
   69\penalty0 (3):\penalty0 369--390, 2007.
 \newblock \doi{10.1111/j.1467-9868.2007.00593.x}.
 
-\bibitem[Flinn(2010)]{flinn2010accuracy}
-Jesse~J. Flinn.
-\newblock Accuracy of estimating age and antler size of photographed deer.
-\newblock Master's thesis, Mississippi State University, 2010.
+\bibitem[Flinn et~al.(2015)Flinn, Demarais, Strickland, Gee, Webb, Jones, and
+  Jacobson]{flinn2015estimating}
+Jeremy~J. Flinn, Stephen Demarais, Bronson~K. Strickland, Kenneth~L. Gee,
+  Stephen~L. Webb, Phillip~D. Jones, and Harry~A. Jacobson.
+\newblock Estimating age and antler traits of photographed male white-tailed
+  deer.
+\newblock \emph{Journal of the Southeastern Association of Fish and Wildlife
+  Agencies}, 2:\penalty0 135--143, 2015.
 
 \bibitem[Gee et~al.(2014)Gee, Webb, and Holman]{gee2013accuracy}
 Kenneth~L. Gee, Stephen~L. Webb, and John~H. Holman.
@@ -88,7 +93,8 @@ Kenneth~L. Gee, Stephen~L. Webb, and John~H. Holman.
 Robert Geirhos, J{\"o}rn-Henrik Jacobsen, Claudio Michaelis, Richard Zemel,
   Wieland Brendel, Matthias Bethge, and Felix~A. Wichmann.
 \newblock Shortcut learning in deep neural networks.
-\newblock \emph{Nature Machine Intelligence}, 2:\penalty0 665--673, 2020.
+\newblock \emph{Nature Machine Intelligence}, 2\penalty0 (11):\penalty0
+  665--673, 2020.
 \newblock \doi{10.1038/s42256-020-00257-z}.
 
 \bibitem[Gilbert \& Stolt(1970)Gilbert and Stolt]{gilbert1970variability}
@@ -239,11 +245,13 @@ C.~W. Severinghaus.
   195--216, 1949.
 \newblock \doi{10.2307/3796089}.
 
-\bibitem[Sim{\'e}oni et~al.(2025)Sim{\'e}oni, Vo, Seitzer,
+\bibitem[Sim{\'e}oni et~al.(2026)Sim{\'e}oni, Vo, Seitzer,
   et~al.]{simeoni2025dinov3}
 Oriane Sim{\'e}oni, Huy~V. Vo, Maximilian Seitzer, et~al.
 \newblock {DINOv3}.
-\newblock arXiv:2508.10104, 2025.
+\newblock \emph{Transactions on Machine Learning Research}, 2026.
+\newblock URL \url{https://openreview.net/forum?id=2NlGyqNjns}.
+\newblock arXiv:2508.10104.
 
 \bibitem[Szegedy et~al.(2016)Szegedy, Vanhoucke, Ioffe, Shlens, and
   Wojna]{szegedy2016rethinking}

@@ -7,42 +7,42 @@ The style file: tmlr.bst
 Database file #1: refs.bib
 You've used 39 entries,
             2773 wiz_defined-function locations,
-            827 strings with 13059 characters,
-and the built_in function-call counts, 22768 in all, are:
-= -- 1994
-> -- 1594
-< -- 30
-+ -- 537
-- -- 498
-* -- 1938
-:= -- 3449
-add.period$ -- 134
+            833 strings with 13347 characters,
+and the built_in function-call counts, 23250 in all, are:
+= -- 2034
+> -- 1650
+< -- 29
++ -- 555
+- -- 516
+* -- 2006
+:= -- 3525
+add.period$ -- 137
 call.type$ -- 39
-change.case$ -- 280
+change.case$ -- 286
 chr.to.int$ -- 39
 cite$ -- 78
-duplicate$ -- 925
-empty$ -- 1667
-format.name$ -- 555
-if$ -- 4784
+duplicate$ -- 935
+empty$ -- 1685
+format.name$ -- 573
+if$ -- 4878
 int.to.chr$ -- 1
 int.to.str$ -- 1
-missing$ -- 33
-newline$ -- 220
+missing$ -- 35
+newline$ -- 223
 num.names$ -- 156
-pop$ -- 566
+pop$ -- 570
 preamble$ -- 1
-purify$ -- 241
+purify$ -- 247
 quote$ -- 0
-skip$ -- 807
+skip$ -- 815
 stack$ -- 0
-substring$ -- 873
-swap$ -- 165
+substring$ -- 898
+swap$ -- 166
 text.length$ -- 14
 text.prefix$ -- 0
 top$ -- 0
 type$ -- 429
 warning$ -- 0
-while$ -- 179
+while$ -- 181
 width$ -- 0
-write$ -- 541
+write$ -- 548
